@@ -110,7 +110,7 @@ Background Scheduler (Detect anomalies every 5 min)
 Mod Dashboard (Display intelligence)
 ```
 
-For detailed technical architecture, see [ARCHITECTURE.md](https://github.com/yourusername/AUTOTRAIN/blob/main/ARCHITECTURE.md)
+For detailed technical architecture, see [ARCHITECTURE.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/ARCHITECTURE.md)
 
 ### Code Structure
 
@@ -346,7 +346,7 @@ We envision a future where:
 
 ### GitHub Repository
 
-**Repository:** [https://github.com/yourusername/AUTOTRAIN](https://github.com/yourusername/AUTOTRAIN)
+**Repository:** [https://github.com/ansonj-dev/AUTOTRIAN](https://github.com/ansonj-dev/AUTOTRIAN)
 
 ### Installation
 
@@ -355,8 +355,8 @@ We envision a future where:
 npm install -g devvit
 
 # Clone repository
-git clone https://github.com/yourusername/AUTOTRAIN.git
-cd AUTOTRAIN
+git clone https://github.com/ansonj-dev/AUTOTRIAN.git
+cd AUTOTRIAN
 
 # Login to Devvit
 devvit login
@@ -368,19 +368,19 @@ devvit upload
 devvit install autotrain r/yoursubreddit
 ```
 
-For detailed installation instructions, see [INSTALLATION.md](https://github.com/yourusername/AUTOTRAIN/blob/main/INSTALLATION.md)
+For detailed installation instructions, see [INSTALLATION.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/INSTALLATION.md)
 
 ### Comprehensive Documentation
 
 AUTOTRAIN includes extensive documentation to help you understand and use the tool effectively:
 
 #### **Getting Started**
-- **[README.md](https://github.com/yourusername/AUTOTRAIN/blob/main/README.md)** - Project overview and feature summary
-- **[QUICKSTART.md](https://github.com/yourusername/AUTOTRAIN/blob/main/QUICKSTART.md)** - 5-minute setup guide
-- **[INSTALLATION.md](https://github.com/yourusername/AUTOTRAIN/blob/main/INSTALLATION.md)** - Detailed installation steps
+- **[README.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/README.md)** - Project overview and feature summary
+- **[QUICKSTART.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/QUICKSTART.md)** - 5-minute setup guide
+- **[INSTALLATION.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/INSTALLATION.md)** - Detailed installation steps
 
 #### **Using AUTOTRAIN**
-- **[TOOL_OVERVIEW.md](https://github.com/yourusername/AUTOTRAIN/blob/main/TOOL_OVERVIEW.md)** - Complete functionality guide
+- **[TOOL_OVERVIEW.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/TOOL_OVERVIEW.md)** - Complete functionality guide
   - Detailed explanation of all 6 core features
   - Step-by-step moderator workflows
   - User experience documentation
@@ -389,16 +389,16 @@ AUTOTRAIN includes extensive documentation to help you understand and use the to
   - Data privacy and compliance information
 
 #### **Technical Documentation**
-- **[ARCHITECTURE.md](https://github.com/yourusername/AUTOTRAIN/blob/main/ARCHITECTURE.md)** - Technical architecture and design decisions
-- **[TESTING.md](https://github.com/yourusername/AUTOTRAIN/blob/main/TESTING.md)** - 24 manual test cases and procedures
-- **[PROJECT_SUMMARY.md](https://github.com/yourusername/AUTOTRAIN/blob/main/PROJECT_SUMMARY.md)** - Complete project overview
+- **[ARCHITECTURE.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/ARCHITECTURE.md)** - Technical architecture and design decisions
+- **[TESTING.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/TESTING.md)** - 24 manual test cases and procedures
+- **[PROJECT_SUMMARY.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/PROJECT_SUMMARY.md)** - Complete project overview
 
 #### **Contributing**
-- **[CONTRIBUTING.md](https://github.com/yourusername/AUTOTRAIN/blob/main/CONTRIBUTING.md)** - Contribution guidelines
+- **[CONTRIBUTING.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/CONTRIBUTING.md)** - Contribution guidelines
 
 ### Key Features Documentation
 
-For a complete understanding of how AUTOTRAIN works, we recommend reading **[TOOL_OVERVIEW.md](https://github.com/yourusername/AUTOTRAIN/blob/main/TOOL_OVERVIEW.md)**, which includes:
+For a complete understanding of how AUTOTRAIN works, we recommend reading **[TOOL_OVERVIEW.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/TOOL_OVERVIEW.md)**, which includes:
 
 - **Real-Time Risk Profiling** - How the 0-100 scoring algorithm works, all risk factors explained
 - **Graduated Strike System** - Complete workflow for Strike 1, 2, and 3 with modmail templates
@@ -465,15 +465,15 @@ AUTOTRAIN combines capabilities not found together in existing Reddit moderation
 **Project Name:** AUTOTRAIN  
 **Submission Date:** May 26, 2026
 
-**GitHub Repository:** [https://github.com/yourusername/AUTOTRAIN](https://github.com/yourusername/AUTOTRAIN)  
-**Documentation:** [TOOL_OVERVIEW.md](https://github.com/yourusername/AUTOTRAIN/blob/main/TOOL_OVERVIEW.md)  
-**Installation Guide:** [INSTALLATION.md](https://github.com/yourusername/AUTOTRAIN/blob/main/INSTALLATION.md)
+**GitHub Repository:** [https://github.com/ansonj-dev/AUTOTRIAN](https://github.com/ansonj-dev/AUTOTRIAN)  
+**Documentation:** [TOOL_OVERVIEW.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/TOOL_OVERVIEW.md)  
+**Installation Guide:** [INSTALLATION.md](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/INSTALLATION.md)
 
 ---
 
 ## 📄 License
 
-MIT License - See [LICENSE](https://github.com/yourusername/AUTOTRAIN/blob/main/LICENSE) file for details
+MIT License - See [LICENSE](https://github.com/ansonj-dev/AUTOTRIAN/blob/main/LICENSE) file for details
 
 ---
 
