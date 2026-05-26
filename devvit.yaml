@@ -1,0 +1,21 @@
+name: auto-train
+version: 1.0.0
+slug: autotrain
+permissions:
+  - posts:read
+  - posts:write
+  - comments:read
+  - comments:write
+  - modactions:read
+  - modactions:write
+  - users:read
+  - modmail:write
+  - subreddit:read
+  - scheduler
+capabilities:
+  - redis
+  - scheduler
+  - customPost
+  - context_menu
+  - settings
+  - triggers

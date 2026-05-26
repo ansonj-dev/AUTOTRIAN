@@ -1,0 +1,27 @@
+{
+  "name": "auto-train",
+  "version": "0.0.0",
+  "description": "AUTOTRAIN - Advanced moderation tool with threat intelligence and graduated enforcement for Reddit moderators",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "devvit playtest",
+    "build": "devvit build",
+    "upload": "devvit upload",
+    "publish": "devvit publish"
+  },
+  "keywords": [
+    "reddit",
+    "moderation",
+    "devvit",
+    "automation",
+    "threat-intelligence"
+  ],
+  "author": "",
+  "license": "BSD-3-Clause",
+  "devDependencies": {
+    "@devvit/public-api": "0.12.24",
+    "typescript": "^5.0.0"
+  },
+  "type": "module",
+  "private": true
+}
