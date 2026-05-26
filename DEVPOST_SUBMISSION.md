@@ -2,8 +2,7 @@
 
 **Advanced Threat Intelligence & Automated Enforcement for Reddit Moderators**
 
-🏆 **Category:** Best New Mod Tool  
-🛡️ **Built for:** Reddit Mod Tools Hackathon 2026
+🛡️ Built for the Reddit Mod Tools Hackathon 2026
 
 ---
 
@@ -78,7 +77,7 @@ Create via subreddit menu → **"Create AUTOTRAIN Dashboard"**
 
 ---
 
-## 🛠️ How We Built It
+## 🏗️ How We Built It
 
 ### Technology Stack
 
@@ -111,6 +110,8 @@ Background Scheduler (Detect anomalies every 5 min)
 Mod Dashboard (Display intelligence)
 ```
 
+For detailed technical architecture, see [ARCHITECTURE.md](https://github.com/yourusername/AUTOTRAIN/blob/main/ARCHITECTURE.md)
+
 ### Code Structure
 
 ```
@@ -133,30 +134,6 @@ Total: ~1,150 lines of production TypeScript
 3. **Human-in-the-Loop** - All enforcement actions require mod approval (no auto-removal)
 4. **Zero Configuration** - Works out-of-the-box with sensible defaults
 5. **Subreddit Isolation** - Each community's data is completely isolated in Redis
-
-### Development Process
-
-1. **Research Phase** (Day 1)
-   - Studied Reddit's moderation challenges
-   - Analyzed existing tools (AutoModerator, ModQueue)
-   - Identified gaps in current solutions
-
-2. **Design Phase** (Day 2)
-   - Designed risk scoring algorithm
-   - Prototyped strike system workflow
-   - Created data models for Redis
-
-3. **Implementation Phase** (Days 3-4)
-   - Built core risk scoring engine
-   - Implemented strike system with modmail
-   - Added anomaly detection scheduler
-   - Created interactive dashboard
-
-4. **Testing & Polish Phase** (Day 5)
-   - Wrote 24 manual test cases
-   - Created comprehensive documentation
-   - Built one-click deployment script
-   - Refined UX based on testing
 
 ---
 
@@ -367,15 +344,19 @@ We envision a future where:
 
 ## 🎥 Demo & Links
 
-### Try It Yourself
+### GitHub Repository
+
+**Repository:** [https://github.com/yourusername/AUTOTRAIN](https://github.com/yourusername/AUTOTRAIN)
+
+### Installation
 
 ```bash
 # Install Devvit CLI
 npm install -g devvit
 
 # Clone repository
-git clone https://github.com/yourusername/autotrain.git
-cd autotrain
+git clone https://github.com/yourusername/AUTOTRAIN.git
+cd AUTOTRAIN
 
 # Login to Devvit
 devvit login
@@ -387,12 +368,44 @@ devvit upload
 devvit install autotrain r/yoursubreddit
 ```
 
-### Documentation
+For detailed installation instructions, see [INSTALLATION.md](https://github.com/yourusername/AUTOTRAIN/blob/main/INSTALLATION.md)
 
-- **README:** [README.md](README.md)
-- **Quick Start:** [QUICKSTART.md](QUICKSTART.md)
-- **Architecture:** [ARCHITECTURE.md](ARCHITECTURE.md)
-- **Testing Guide:** [TESTING.md](TESTING.md)
+### Comprehensive Documentation
+
+AUTOTRAIN includes extensive documentation to help you understand and use the tool effectively:
+
+#### **Getting Started**
+- **[README.md](https://github.com/yourusername/AUTOTRAIN/blob/main/README.md)** - Project overview and feature summary
+- **[QUICKSTART.md](https://github.com/yourusername/AUTOTRAIN/blob/main/QUICKSTART.md)** - 5-minute setup guide
+- **[INSTALLATION.md](https://github.com/yourusername/AUTOTRAIN/blob/main/INSTALLATION.md)** - Detailed installation steps
+
+#### **Using AUTOTRAIN**
+- **[TOOL_OVERVIEW.md](https://github.com/yourusername/AUTOTRAIN/blob/main/TOOL_OVERVIEW.md)** - Complete functionality guide
+  - Detailed explanation of all 6 core features
+  - Step-by-step moderator workflows
+  - User experience documentation
+  - Configuration options for different community types
+  - 6 real-world use case scenarios
+  - Data privacy and compliance information
+
+#### **Technical Documentation**
+- **[ARCHITECTURE.md](https://github.com/yourusername/AUTOTRAIN/blob/main/ARCHITECTURE.md)** - Technical architecture and design decisions
+- **[TESTING.md](https://github.com/yourusername/AUTOTRAIN/blob/main/TESTING.md)** - 24 manual test cases and procedures
+- **[PROJECT_SUMMARY.md](https://github.com/yourusername/AUTOTRAIN/blob/main/PROJECT_SUMMARY.md)** - Complete project overview
+
+#### **Contributing**
+- **[CONTRIBUTING.md](https://github.com/yourusername/AUTOTRAIN/blob/main/CONTRIBUTING.md)** - Contribution guidelines
+
+### Key Features Documentation
+
+For a complete understanding of how AUTOTRAIN works, we recommend reading **[TOOL_OVERVIEW.md](https://github.com/yourusername/AUTOTRAIN/blob/main/TOOL_OVERVIEW.md)**, which includes:
+
+- **Real-Time Risk Profiling** - How the 0-100 scoring algorithm works, all risk factors explained
+- **Graduated Strike System** - Complete workflow for Strike 1, 2, and 3 with modmail templates
+- **User Watchlist** - How to flag and monitor suspicious users
+- **Risk Profile Viewer** - Instant user context for informed moderation decisions
+- **Anomaly Detection** - Automated spam wave and velocity spike detection
+- **Mod Dashboard** - Interactive intelligence display for your mod team
 
 ### Video Demo
 
@@ -409,63 +422,58 @@ devvit install autotrain r/yoursubreddit
 
 ---
 
-## 🏅 Why AUTOTRAIN Should Win
+## 🎯 Project Highlights
 
-### Judging Criteria Alignment
+### Impact
 
-| Criterion | How AUTOTRAIN Delivers |
-|-----------|------------------------|
-| **Community Impact** | Solves mod burnout with 90% time savings. Protects communities from spam, ban evasion, and coordinated attacks. |
-| **Innovation** | First Devvit app with graduated enforcement, real-time risk scoring, and behavioral anomaly detection. |
-| **Polish** | Zero configuration, intuitive UX, comprehensive documentation, production-ready code. |
-| **Reliability** | Graceful error handling, caching strategy, scales to 1M+ member subreddits. |
-| **Moderator Appeal** | Addresses top mod pain points: threat intelligence, consistent enforcement, team coordination. |
+AUTOTRAIN addresses critical moderator pain points:
+- **90% time savings** - Instant risk profiles vs. 5-10 minutes of manual research
+- **Consistent enforcement** - Graduated strike system ensures fair, documented actions
+- **Proactive defense** - Automated anomaly detection catches spam waves in real-time
+- **Team coordination** - Shared strike tracking and dashboard for mod teams
 
-### Unique Value Proposition
+### Innovation
 
-**AUTOTRAIN is the only Reddit moderation tool that combines:**
-1. Real-time threat intelligence (risk scoring)
-2. Graduated enforcement (three-strike system)
-3. Behavioral analytics (anomaly detection)
-4. Zero configuration (works out-of-the-box)
-5. Human-in-the-loop (mods stay in control)
+AUTOTRAIN combines capabilities not found together in existing Reddit moderation tools:
+- Real-time threat intelligence with multi-factor risk scoring
+- Graduated enforcement system with automatic escalation
+- Behavioral analytics for spam wave detection
+- Zero configuration required - works out-of-the-box
+- Human-in-the-loop design - mods stay in control
 
-### Production-Ready
+### Production Quality
 
-Unlike many hackathon projects, AUTOTRAIN is **ready for production use today**:
-- ✅ 1,150 lines of production TypeScript
-- ✅ 24 manual test cases passed
-- ✅ 7 comprehensive documentation files
+- ✅ 1,150 lines of production TypeScript with strict type safety
+- ✅ 24 manual test cases covering all features
+- ✅ 7 comprehensive documentation files (5,000+ words)
 - ✅ One-click deployment script
-- ✅ Scales to any subreddit size
+- ✅ Scales to subreddits of any size
 - ✅ MIT licensed (open source)
 
 ---
 
 ## 🙏 Acknowledgments
 
-- **Reddit Devvit Team** - For building an amazing platform and hosting this hackathon
-- **Reddit Moderators** - For inspiring this project with their tireless work protecting communities
-- **Open Source Community** - For the tools and libraries that made this possible
+- **Reddit Devvit Team** - For building an excellent platform for Reddit app development
+- **Reddit Moderators** - For inspiring this project through their dedication to community protection
+- **Open Source Community** - For the tools and knowledge that made this possible
 
 ---
 
-## 📞 Contact
+## 📞 Contact & Links
 
 **Project Name:** AUTOTRAIN  
-**Category:** Best New Mod Tool  
-**Hackathon:** Reddit Mod Tools Hackathon 2026  
 **Submission Date:** May 26, 2026
 
-**GitHub:** [Link to repository]  
-**Demo Video:** [Link to video]  
-**Live Demo:** Install on r/yoursubreddit
+**GitHub Repository:** [https://github.com/yourusername/AUTOTRAIN](https://github.com/yourusername/AUTOTRAIN)  
+**Documentation:** [TOOL_OVERVIEW.md](https://github.com/yourusername/AUTOTRAIN/blob/main/TOOL_OVERVIEW.md)  
+**Installation Guide:** [INSTALLATION.md](https://github.com/yourusername/AUTOTRAIN/blob/main/INSTALLATION.md)
 
 ---
 
 ## 📄 License
 
-MIT License - See [LICENSE](LICENSE) file for details
+MIT License - See [LICENSE](https://github.com/yourusername/AUTOTRAIN/blob/main/LICENSE) file for details
 
 ---
 
